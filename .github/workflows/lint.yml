@@ -56,7 +56,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - id: govulncheck
-        uses: golang/govulncheck-action@032d45514ae346b1db93c04b0c90b841c370344f # v1.1.0
+        uses: step-security/govulncheck-action@69088533c1cc843948000b4f488038439fd5332a # v1.1.0
         with:
           go-version-file: './go.mod'
           check-latest: true
